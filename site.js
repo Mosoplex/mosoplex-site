@@ -39,7 +39,7 @@ function initContactForm(root) {
       }
     } else if (CONTACT.email) {
       const body = encodeURIComponent(Object.entries(data).map(([k, v]) => `${k}: ${v}`).join("\n"));
-      msg.innerHTML = `This form opens your email app. <a href="mailto:${CONTACT.email}?subject=Mosoplex%20enquiry&body=${body}">Send this note by email</a>.`;
+      msg.innerHTML = `This form opens your email app. <a href="mailto:${CONTACT.email}?subject=Mosoplex%20inquiry&body=${body}">Send this note by email</a>.`;
     } else {
       msg.textContent = "This form is not connected yet, so your note was not sent. It will work once the site launches.";
     }
