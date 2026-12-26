@@ -114,6 +114,11 @@ section + section:not(.band) { border-top: 1px solid var(--line); }
 /* Bamboo hero figure */
 .grove { width: 100%; }
 .grove text { font-family: var(--font-display); }
+/* Light theme: the bamboo turns green, matching the light logo. */
+:root[data-site-theme="light"] .grove stop { stop-color: #26683e; }
+:root[data-site-theme="light"] .grove stop:nth-child(2) { stop-color: #57a564; }
+:root[data-site-theme="light"] .grove stop:nth-child(3) { stop-color: #6bb677; }
+:root[data-site-theme="light"] .grove stop:nth-child(4) { stop-color: #2f7a48; }
 @media (prefers-reduced-motion: no-preference) {
   .grove .seg { transform-box: fill-box; transform-origin: bottom; animation: grow 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
   .grove .seg.s2 { animation-delay: 0.35s; } .grove .seg.s3 { animation-delay: 0.7s; }
