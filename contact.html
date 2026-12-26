@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Mosoplex</title>
+<meta name="description" content="Request a confidential consultation with Mosoplex.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@1&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#151714">
+<meta property="og:title" content="Contact Mosoplex">
+<meta property="og:description" content="Request a confidential consultation with Mosoplex.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mosoplex.com/icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html"><img src="logo-wordmark.png" alt="Mosoplex" width="659" height="196"></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="nav" id="site-nav" aria-label="Main"><a href="training.html">AI Training</a><a href="embedded-engineer.html">Embedded Engineer</a><a href="services.html">AI Services</a><a href="how-it-works.html">How it works</a><a href="workflows.html">Examples</a><a href="resources.html">Guides</a><a href="about.html">About</a><a class="btn" href="contact.html">Request a consultation</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap stack-lg">
+  <p class="label">Contact</p>
+  <h1>Request a <span class="hl">private consultation.</span></h1>
+  <p class="lede">A confidential conversation with a senior member of our team. We will ask how your organization runs and tell you honestly whether we can help.</p>
+  <p data-contact></p>
+</div></section>
+<section><div class="wrap split">
+  <div class="stack"><p class="label">What happens next</p><h2>Three steps.</h2>
+    <ol class="steps">
+      <li><div><strong>You send a note.</strong> <span class="muted">A few lines is enough.</span></div></li>
+      <li><div><strong>We reply within one business day.</strong> <span class="muted">With a time for a call.</span></div></li>
+      <li><div><strong>We talk in confidence.</strong> <span class="muted">You leave with a suggested first step.</span></div></li>
+    </ol>
+  </div>
+  <form id="contact-form" class="stack" novalidate>
+    <div class="field"><label for="cf-name">Your name</label><input type="text" id="cf-name" name="name" autocomplete="name" required></div>
+    <div class="field"><label for="cf-company">Organization</label><input type="text" id="cf-company" name="company" autocomplete="organization"></div>
+    <div class="field"><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" autocomplete="email" required></div>
+    <div class="field"><label for="cf-phone">Phone (optional)</label><input type="tel" id="cf-phone" name="phone" autocomplete="tel"></div>
+    <div class="field"><label for="cf-size">Organization type</label><select id="cf-size" name="organization_type"><option value="">Choose one</option><option>Private equity firm</option><option>Portfolio company</option><option>Energy or industrial company</option><option>Enterprise business unit</option><option>Privately held business</option><option>Consulting or advisory firm</option><option>Other</option></select></div>
+    <div class="field"><label for="cf-interest">What are you interested in?</label><select id="cf-interest" name="interest"><option value="">Not sure yet</option><option>AI Training</option><option>Embedded Engineer</option><option>Workflow Audit</option><option>A specific build</option><option>Ongoing Support</option><option>A portfolio or multi-site program</option></select></div>
+    <div class="field"><label for="cf-message">What would you like to discuss?</label><textarea id="cf-message" name="message"></textarea></div>
+    <div class="btn-row"><button class="btn" type="submit">Send</button></div>
+    <p id="contact-msg" class="form-msg" hidden aria-live="polite"></p>
+  </form>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div><a class="logo" href="index.html"><img src="logo-tagline.png" alt="Mosoplex. Human-rooted. AI-grown." width="659" height="232"></a>
+<p class="muted" style="margin-top:.6rem;max-width:30ch">Boutique AI advisory, training and embedded engineering. Houston, Texas.</p></div>
+<div><p class="label">What we do</p><ul><li><a href="training.html">AI Training</a></li><li><a href="embedded-engineer.html">Embedded Engineer</a></li><li><a href="services.html">AI Services</a></li><li><a href="pricing.html">How pricing works</a></li></ul></div>
+<div><p class="label">Learn</p><ul><li><a href="how-it-works.html">How it works</a></li><li><a href="workflows.html">Example workflows</a></li><li><a href="readiness-check.html">AI readiness check</a></li><li><a href="resources.html">Guides</a></li><li><a href="faq.html">Questions</a></li></ul></div>
+<div><p class="label">Company</p><ul><li><a href="about.html">About</a></li><li><a href="who-we-help.html">Who we work with</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 Mosoplex. Houston, Texas.</span><span>Workflow examples on this site are illustrations, not client results.</span></div>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>

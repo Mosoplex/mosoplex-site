@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI readiness check</title>
+<meta name="description" content="An eight-question check that suggests whether a business should start with AI training, a workflow audit or an embedded engineer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@1&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#151714">
+<meta property="og:title" content="AI readiness check">
+<meta property="og:description" content="An eight-question check that suggests whether a business should start with AI training, a workflow audit or an embedded engineer.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mosoplex.com/icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="readiness-check">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html"><img src="logo-wordmark.png" alt="Mosoplex" width="659" height="196"></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="nav" id="site-nav" aria-label="Main"><a href="training.html">AI Training</a><a href="embedded-engineer.html">Embedded Engineer</a><a href="services.html">AI Services</a><a href="how-it-works.html">How it works</a><a href="workflows.html">Examples</a><a href="resources.html">Guides</a><a href="about.html">About</a><a class="btn" href="contact.html">Request a consultation</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap stack-lg">
+  <p class="label">Self-assessment · Two minutes</p>
+  <h1>Where should your organization <span class="hl">start with AI</span>?</h1>
+  <p class="lede">Eight questions. Your answers stay in your browser and are not sent to us.</p>
+</div></section>
+<section><div class="wrap">
+  <form id="readiness-form" class="stack-lg" style="max-width:720px" novalidate>
+<fieldset><legend>1. How does your team use AI today?</legend><label class="opt"><input type="radio" name="q1" id="q1o0" value="0"> <span>Hardly at all</span></label><label class="opt"><input type="radio" name="q1" id="q1o1" value="1"> <span>A few people use it on their own</span></label><label class="opt"><input type="radio" name="q1" id="q1o2" value="2"> <span>Most people use it with shared rules</span></label></fieldset>
+<fieldset><legend>2. Do you have written rules for what staff may put into AI tools?</legend><label class="opt"><input type="radio" name="q2" id="q2o0" value="0"> <span>No</span></label><label class="opt"><input type="radio" name="q2" id="q2o1" value="1"> <span>Informal understanding only</span></label><label class="opt"><input type="radio" name="q2" id="q2o2" value="2"> <span>Yes, written and shared</span></label></fieldset>
+<fieldset><legend>3. Does the business pay for company AI accounts?</legend><label class="opt"><input type="radio" name="q3" id="q3o0" value="0"> <span>No</span></label><label class="opt"><input type="radio" name="q3" id="q3o1" value="1"> <span>A few seats</span></label><label class="opt"><input type="radio" name="q3" id="q3o2" value="2"> <span>Yes, for most of the team</span></label></fieldset>
+<fieldset><legend>4. How much of your team's week is repeat work, such as quotes, data entry and follow-ups?</legend><label class="opt"><input type="radio" name="q4" id="q4o0" value="0"> <span>Very little</span></label><label class="opt"><input type="radio" name="q4" id="q4o1" value="1"> <span>Some</span></label><label class="opt"><input type="radio" name="q4" id="q4o2" value="2"> <span>A lot</span></label></fieldset>
+<fieldset><legend>5. Could you name three routines you would automate first?</legend><label class="opt"><input type="radio" name="q5" id="q5o0" value="0"> <span>Not really</span></label><label class="opt"><input type="radio" name="q5" id="q5o1" value="1"> <span>One or two</span></label><label class="opt"><input type="radio" name="q5" id="q5o2" value="2"> <span>Yes, right now</span></label></fieldset>
+<fieldset><legend>6. Where does your business information live?</legend><label class="opt"><input type="radio" name="q6" id="q6o0" value="0"> <span>Mostly paper and people's heads</span></label><label class="opt"><input type="radio" name="q6" id="q6o1" value="1"> <span>Spread across spreadsheets and inboxes</span></label><label class="opt"><input type="radio" name="q6" id="q6o2" value="2"> <span>Mostly in systems such as a CRM or accounting software</span></label></fieldset>
+<fieldset><legend>7. Is there someone who would own an AI project?</legend><label class="opt"><input type="radio" name="q7" id="q7o0" value="0"> <span>No one has time</span></label><label class="opt"><input type="radio" name="q7" id="q7o1" value="1"> <span>Someone could, part time</span></label><label class="opt"><input type="radio" name="q7" id="q7o2" value="2"> <span>Yes, a named person</span></label></fieldset>
+<fieldset><legend>8. Have you tried to build an AI workflow before?</legend><label class="opt"><input type="radio" name="q8" id="q8o0" value="0"> <span>No</span></label><label class="opt"><input type="radio" name="q8" id="q8o1" value="1"> <span>Tried, and it did not stick</span></label><label class="opt"><input type="radio" name="q8" id="q8o2" value="2"> <span>Yes, and at least one is in use</span></label></fieldset>
+  <div class="btn-row"><button class="btn" type="submit">Show my starting point</button></div>
+  </form>
+  <div id="readiness-result" class="result" style="max-width:720px;margin-top:2rem" hidden aria-live="polite"></div>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div><a class="logo" href="index.html"><img src="logo-tagline.png" alt="Mosoplex. Human-rooted. AI-grown." width="659" height="232"></a>
+<p class="muted" style="margin-top:.6rem;max-width:30ch">Boutique AI advisory, training and embedded engineering. Houston, Texas.</p></div>
+<div><p class="label">What we do</p><ul><li><a href="training.html">AI Training</a></li><li><a href="embedded-engineer.html">Embedded Engineer</a></li><li><a href="services.html">AI Services</a></li><li><a href="pricing.html">How pricing works</a></li></ul></div>
+<div><p class="label">Learn</p><ul><li><a href="how-it-works.html">How it works</a></li><li><a href="workflows.html">Example workflows</a></li><li><a href="readiness-check.html">AI readiness check</a></li><li><a href="resources.html">Guides</a></li><li><a href="faq.html">Questions</a></li></ul></div>
+<div><p class="label">Company</p><ul><li><a href="about.html">About</a></li><li><a href="who-we-help.html">Who we work with</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 Mosoplex. Houston, Texas.</span><span>Workflow examples on this site are illustrations, not client results.</span></div>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
