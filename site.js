@@ -111,7 +111,30 @@ function labelTables(root) {
 }
 function initPage(root) { labelTables(root);  fillContact(root); initContactForm(root); initFilter(root); initQuiz(root); markNav(); }
 
+// ---------- Dark and light theme ----------
+// Dark is the default. The choice is remembered in this browser; a small script
+// in each page's head applies it before the page is drawn.
+function initTheme() {
+  const btn = document.querySelector(".theme-btn"), root = document.documentElement;
+  if (!btn) return;
+  const paint = () => {
+    const light = root.dataset.siteTheme === "light";
+    btn.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+    btn.title = btn.getAttribute("aria-label");
+    const bar = document.querySelector('meta[name="theme-color"]');
+    if (bar) bar.content = light ? "#fcfbf8" : "#151714";
+  };
+  btn.addEventListener("click", () => {
+    const next = root.dataset.siteTheme === "light" ? "dark" : "light";
+    if (next === "light") root.dataset.siteTheme = "light"; else delete root.dataset.siteTheme;
+    try { localStorage.setItem("mosoplex-theme", next); } catch (e) {}
+    paint();
+  });
+  paint();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  initTheme();
   const btn = document.querySelector(".menu-btn"), nav = document.querySelector(".nav");
   if (btn) btn.addEventListener("click", () => { const o = nav.classList.toggle("open"); btn.setAttribute("aria-expanded", String(o)); });
   initPage(document);

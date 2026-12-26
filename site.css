@@ -2,7 +2,7 @@
    Brand: gold bamboo on near-black, ivory type. "Human-rooted. AI-grown."
    Layout idea: a dark, quiet page where gold marks growth. Steps and rules are
    drawn as bamboo segments with node gaps; ivory panels hold the offers.
-   One committed dark world, so the palette is the same in every viewer theme. */
+   Dark is the default. The header button switches to the light theme (data-site-theme="light"). */
 :root {
   --bg: #151714;          /* logo background */
   --surface: #1d201c;
@@ -12,12 +12,19 @@
   --accent: #e9c467;      /* gold, readable on dark */
   --gold: linear-gradient(135deg, #c08a2a 0%, #f3d477 45%, #fcedb7 55%, #c9952f 100%);
   --on-gold: #151714;
-  --font-display: "Outfit", "Century Gothic", "Avenir Next", Arial, sans-serif;
+  --font-display: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --font-accent: "Instrument Serif", Georgia, "Times New Roman", serif;
-  --font-body: "Figtree", "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
   --wrap: 1140px;
   --gutter: clamp(18px, 4vw, 40px);
+  --hl: var(--gold);
   color-scheme: dark;
+}
+/* Light theme: the same tokens in daylight. Gold text deepens so it stays readable. */
+:root[data-site-theme="light"] {
+  --bg: #fcfbf8; --surface: #ffffff; --fg: #151714; --muted: #5c5a50; --line: #dedacd; --accent: #84601a;
+  --hl: linear-gradient(135deg, #7d5813 0%, #b07c1f 48%, #96690f 100%);
+  color-scheme: light;
 }
 /* Ivory panels redefine the same tokens locally. */
 .band {
@@ -25,6 +32,7 @@
   --line: #d6d2c4; --accent: #84601a;
   background: var(--bg); color: var(--fg);
 }
+:root[data-site-theme="light"] .band { --bg: #f1eee4; --line: #d6d2c4; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -32,7 +40,7 @@ body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--fo
 img, svg { max-width: 100%; }
 a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 2px solid #f3d477; outline-offset: 3px; border-radius: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.08; margin: 0; text-wrap: balance; letter-spacing: -0.02em; font-weight: 600; }
 h1 { font-size: clamp(2.5rem, 6.4vw, 4.9rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1.02; }
 h2 { font-size: clamp(1.85rem, 3.8vw, 2.9rem); }
@@ -52,23 +60,31 @@ strong { font-weight: 600; }
 .label { font-family: var(--font-display); font-size: 0.76rem; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
 /* Emphasis in headlines: serif italic in gold. */
 .hl { font-family: var(--font-accent); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--accent); font-size: 1.08em; }
-:not(.band) > .wrap .hl, .hero .hl, .page-hero .hl { background: var(--gold); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 0.06em; }
+:not(.band) > .wrap .hl, .hero .hl, .page-hero .hl { background: var(--hl); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 0.06em; }
 .band .hl { background: none; color: var(--accent); }
 
 /* Header */
 .skip { position: absolute; left: -999px; top: 0; background: #f3d477; color: var(--on-gold); padding: 0.6rem 1rem; z-index: 50; }
 .skip:focus { left: 0; }
-.site-header { background: #151714; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
-.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; min-height: 72px; flex-wrap: wrap; }
+.site-header { background: var(--bg); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
+.site-header .wrap { max-width: 1180px; display: flex; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; min-height: 72px; flex-wrap: wrap; }
 .logo { display: inline-flex; align-items: center; text-decoration: none; }
 .logo img { height: 44px; width: auto; display: block; }
-.nav { display: flex; align-items: center; gap: 0.2rem 1rem; flex-wrap: wrap; }
+.logo .on-light, :root[data-site-theme="light"] .logo .on-dark { display: none; }
+:root[data-site-theme="light"] .logo .on-light { display: block; }
+.nav { display: flex; align-items: center; gap: 0.2rem 1rem; flex-wrap: wrap; font-family: var(--font-display); margin-left: auto; }
 .nav a { color: var(--fg); text-decoration: none; font-size: 0.92rem; padding: 0.4rem 0; border-bottom: 1px solid transparent; opacity: 0.86; }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--accent); opacity: 1; }
 .nav .btn { padding: 0.55rem 1.1rem; border: 0; opacity: 1; color: var(--on-gold); }
+.theme-btn { order: 3; flex: none; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 1px solid var(--line); border-radius: 50%; color: var(--fg); cursor: pointer; padding: 0; }
+.theme-btn:hover { border-color: var(--accent); }
+.theme-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.i-moon, :root[data-site-theme="light"] .i-sun { display: none; }
+:root[data-site-theme="light"] .i-moon { display: block; }
 .menu-btn { display: none; background: none; border: 1px solid var(--line); color: var(--fg); font: inherit; font-size: 0.95rem; padding: 0.45rem 0.9rem; border-radius: 999px; cursor: pointer; }
-@media (max-width: 1180px) {
-  .menu-btn { display: inline-block; }
+@media (max-width: 1240px) {
+  .menu-btn { display: inline-block; min-height: 44px; }
+  .theme-btn { order: 0; margin-left: auto; }
   .nav { display: none; width: 100%; flex-direction: column; align-items: flex-start; padding-bottom: 1.2rem; gap: 0.3rem; }
   .nav.open { display: flex; }
   .nav a { padding: 0.5rem 0; }
@@ -143,6 +159,7 @@ section + section:not(.band) { border-top: 1px solid var(--line); }
 
 /* Ticket (example week) */
 .ticket { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; font-size: 0.97rem; overflow: hidden; box-shadow: 0 30px 60px -40px #000; }
+:root[data-site-theme="light"] .ticket { box-shadow: 0 24px 50px -40px rgba(21, 23, 20, 0.5); }
 .ticket-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1rem 1.3rem; border-bottom: 1px solid var(--line); }
 .ticket-row { display: grid; grid-template-columns: 2.8rem minmax(0, 1fr) auto; gap: 0.9rem; align-items: baseline; padding: 0.9rem 1.3rem; border-bottom: 1px solid var(--line); }
 .ticket-row .day { font-family: var(--font-display); font-size: 0.78rem; letter-spacing: 0.16em; color: var(--muted); }
@@ -192,7 +209,7 @@ input[type="text"], input[type="email"], input[type="tel"], select, textarea {
   font: inherit; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0.8rem 0.9rem; width: 100%;
 }
 input:focus, select:focus, textarea:focus { border-color: var(--accent); }
-input[type="radio"] { accent-color: #e9c467; }
+input[type="radio"] { accent-color: var(--accent); }
 textarea { min-height: 8rem; resize: vertical; }
 fieldset { border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem 1.4rem; margin: 0; background: var(--surface); min-width: 0; }
 fieldset legend { padding: 0 0.5rem; font-family: var(--font-display); font-size: 1.08rem; font-weight: 500; }
@@ -213,7 +230,7 @@ fieldset legend { padding: 0 0.5rem; font-family: var(--font-display); font-size
 .cta > .wrap { position: relative; z-index: 1; }
 
 /* Footer */
-.site-footer { background: #151714; color: var(--fg); padding-block: 3.5rem 2rem; border-top: 1px solid var(--line); }
+.site-footer { --bg: #151714; --fg: #f2f0e9; --muted: #a9a698; --line: #33372f; --accent: #e9c467; background: #151714; color: var(--fg); padding-block: 3.5rem 2rem; border-top: 1px solid var(--line); }
 .site-footer a { color: var(--fg); text-decoration: none; opacity: 0.86; }
 .site-footer a:hover { color: var(--accent); opacity: 1; }
 .site-footer .logo img { height: 92px; margin-left: -4px; }
