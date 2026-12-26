@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-26",
+ "covers": "News from December 9 to 26, 2026",
+ "brief": "Cost rules change on January 1: Microsoft raises Copilot credit prices, and SAP folds most generative AI into the base subscription while agents stay paid. PaperCut print servers are under active attack, with fixes due December 28. Several sources could not be opened directly, and those stories are marked.",
+ "calendar": [
+  {
+   "date": "2026-12-28",
+   "label": "PaperCut fixes due at 11 p.m. UTC",
+   "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Copilot credit pack rises from $200 to $250 a month",
+   "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "SAP free period for custom agent runtime has ended",
+   "url": "https://2-data.com/knowledge-hub/sap-joule-pricing-in-2027-what-happens-when-the-free-joule-studio-runtime-ends/"
+  },
+  {
+   "date": "2027-01-03",
+   "label": "Claude double usage limits end at 4 p.m. Pacific"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Claude 5.6 becomes the Enterprise default unless an owner opts out",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "Claude Sheets switches on by default for eligible Enterprise plans"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Copilot 25,000-credit pack from Jan 1",
+   "value": "$250",
+   "unit": "a month",
+   "change": "Up 25% from $200",
+   "source": "Microsoft, Dec 16",
+   "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+  },
+  {
+   "label": "Claude Opus 5.6, input and output",
+   "value": "$4 / $20",
+   "unit": "per M tokens",
+   "change": "Unchanged from Opus 5.5",
+   "source": "Anthropic, Dec 21",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "label": "Usage at top firms against typical firms",
+   "value": "8.1×",
+   "change": "Up from 4.9× in May",
+   "source": "OpenAI, Nov data",
+   "url": "https://openai.com/signals/enterprise-data/"
+  },
+  {
+   "label": "Time U.S. AI users say they spend fixing AI errors",
+   "value": "6.5",
+   "unit": "hours a week",
+   "change": "U.K. figure is 4.5",
+   "source": "Alteryx, Dec 21",
+   "url": "https://www.prnewswire.com/news-releases/fixing-ai-mistakes-adds-hours-to-workers-weekly-workload-new-alteryx-research-finds-302971951.html"
+  },
+  {
+   "label": "PE managers on Carta paying for Claude or ChatGPT",
+   "value": ">50%",
+   "change": "Claude leads since Q2",
+   "source": "Carta",
+   "url": "https://carta.com/data/ai-adoption-in-pe-q4-2026/"
+  },
+  {
+   "label": "Data center power requested in ERCOT",
+   "value": "177.4",
+   "unit": "GW",
+   "change": "Record peak is 91.1 GW",
+   "source": "ERCOT, Dec 10",
+   "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+  }
+ ],
+ "stories": [
+  {
+   "topic": "Models",
+   "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at the same prices as before",
+   "summary": "Anthropic released both models on December 21 at the same token prices as the 5.5 models. Opus 5.6 is built for multi-hour coding and analysis, and Sonnet 5.6 is the everyday model. Both are on AWS, Google Cloud, Microsoft Foundry and GitHub Copilot. On Enterprise plans they stay off until January 5, when defaults update unless an owner opts out. Claude Code keeps Opus 5.5 as the Enterprise default for now, so an admin has to enable 5.6 there.",
+   "checked": "full",
+   "source": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "date": "2026-12-21"
+   },
+   "more": [
+    {
+     "name": "Claude changelog",
+     "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "name": "GitHub changelog",
+     "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+    },
+    {
+     "name": "Claude Code changelog",
+     "url": "https://code.claude.com/docs/en/changelog",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Pricing and licenses",
+   "headline": "Microsoft raises Copilot credit packs to $250 and changes Dynamics agent billing",
+   "summary": "Microsoft says the 25,000-credit Copilot pack goes from $200 to $250 per tenant per month on January 1. The new price applies to new purchases and renewals. Microsoft is also narrowing who can buy the separate credit pre-purchase plan. In a second notice, it says Dynamics 365 agents will start using credits according to the work each task needs, beginning in January 2027.",
+   "checked": "search",
+   "source": {
+    "name": "Microsoft partner blog",
+    "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options",
+    "date": "2026-12-16",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "eWeek",
+     "url": "https://www.eweek.com/news/copilot-studio-credit-pack-price-increase-2027/",
+     "access": "open"
+    },
+    {
+     "name": "Microsoft Partner Center, December announcements",
+     "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december",
+     "access": "open"
+    },
+    {
+     "name": "ERP Today",
+     "url": "https://erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "SAP",
+   "headline": "SAP moves most generative AI into the base subscription in January",
+   "summary": "SAP says most generative AI features that now use AI Units will move into Base AI at no extra cost in January 2027. It is retiring several per-user Joule Premium packages, while Joule for Consultants stays priced per user. Agents remain a paid feature billed in AI Units. A separate free period for running custom agents on SAP's managed Joule Studio runtime, for select customers, ends December 31.",
+   "checked": "search",
+   "source": {
+    "name": "SAP, AI pricing",
+    "url": "https://www.sap.com/products/artificial-intelligence/pricing.html",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "SAP commercial model whitepaper",
+     "url": "https://d.dam.sap.com/x/bpKWpah/SAP_Business_AI_Commercial_Model_Whitepaper_102726.pdf?rc=19&inline=true",
+     "access": "open"
+    },
+    {
+     "name": "Modish Tech",
+     "url": "https://modishtech.co.uk/blog/what-changes-sap-business-ai-1-january-2027",
+     "access": "open"
+    },
+    {
+     "name": "2Data",
+     "url": "https://2-data.com/knowledge-hub/sap-joule-pricing-in-2027-what-happens-when-the-free-joule-studio-runtime-ends/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "PaperCut says AI-built attacks are hitting its print servers ahead of a fix",
+   "summary": "On December 24, PaperCut warned of targeted attacks on internet-facing NG and MF print servers. It told customers to block internet access to those servers and check for signs of compromise. Fixes are due December 28 at 11 p.m. UTC, and version 24 and older will not get one. Separately, security firm SOCRadar reported that AI agents running an open-source hacking tool probed 51 U.S. government organizations and got into defense suppliers.",
+   "checked": "search",
+   "source": {
+    "name": "PaperCut",
+    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+    "date": "2026-12-24",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "access": "open"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "access": "open"
+    },
+    {
+     "name": "CyberScoop on SOCRadar",
+     "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Adoption",
+   "headline": "OpenAI's customer data shows heavy users pulling away from everyone else",
+   "summary": "In an enterprise report published December 15, OpenAI says the top 10% of its ChatGPT Enterprise customers generated 8.1 times as many output tokens per active user as firms in the middle in November. In May the figure was 4.9 times. The measure counts how much work people hand to AI. It does not measure business value, and it covers only OpenAI's own customers.",
+   "checked": "full",
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/signals/enterprise-data/",
+    "date": "2026-12-15"
+   },
+   "more": [
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows/"
+    }
+   ]
+  },
+  {
+   "topic": "Adoption",
+   "headline": "Workers report hours each week spent fixing AI mistakes",
+   "summary": "Alteryx published a survey on December 21 of 4,000 AI users in the U.S. and U.K. U.S. respondents said they spend about 6.5 hours a week fixing AI errors, and U.K. respondents said 4.5. About six in ten in both countries said their company fails to catch all AI mistakes. These are self-reported answers in a vendor's survey.",
+   "checked": "search",
+   "source": {
+    "name": "Alteryx via PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/fixing-ai-mistakes-adds-hours-to-workers-weekly-workload-new-alteryx-research-finds-302971951.html",
+    "date": "2026-12-21",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Enterprise Times",
+     "url": "https://www.enterprisetimes.co.uk/2026/12/22/alteryx-identifies-the-hidden-cost-of-ai-adoption/",
+     "access": "open"
+    },
+    {
+     "name": "ITPro",
+     "url": "https://www.itpro.com/artificial-intelligence/workers-keep-missing-ai-mistakes",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Private equity",
+   "headline": "More than half of private equity managers on Carta now pay for Claude or ChatGPT",
+   "summary": "Carta's data on its fund-manager customers shows that more than half of private equity managers made a payment for Claude or ChatGPT in the past 12 months. Across all fund managers on Carta the figure was 57.7% in the third quarter, with Claude at 49.7% and ChatGPT at 46.2%. Claude passed ChatGPT as the most common subscription in the second quarter.",
+   "checked": "search",
+   "source": {
+    "name": "Carta",
+    "url": "https://carta.com/data/ai-adoption-in-pe-q4-2026/"
+   },
+   "more": [
+    {
+     "name": "Carta on all private capital",
+     "url": "https://carta.com/data/ai-adoption-private-capital/"
+    }
+   ]
+  },
+  {
+   "topic": "Agents at work",
+   "headline": "Google bundles its Gemini agent into Workspace plans and opens it to Claude",
+   "summary": "Google moved the Gemini agent from private preview to a global rollout on December 9, and existing Workspace Business customers could opt in from December 16. It comes at no extra cost on Business Standard, at $14 a user per month billed annually, and on Business Plus at $22. Administrators can switch on Anthropic's Claude models inside it, and OpenAI models were due to follow in preview. Google also previewed minis. A personal mini acts under one employee's identity. A team mini gets its own company email, Drive and calendar, and starts with no access to private content.",
+   "checked": "full",
+   "source": {
+    "name": "VentureBeat",
+    "url": "https://venturebeat.com/ai/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+    "date": "2026-12-09"
+   },
+   "more": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+     "name": "Info-Tech",
+     "url": "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026"
+    }
+   ]
+  },
+  {
+   "topic": "Energy and industry",
+   "headline": "ERCOT counts 177 GW of data center requests, about twice its record peak",
+   "summary": "In a report dated December 10, ERCOT said 429 proposed data center facilities asked for 177.4 gigawatts of grid power. The grid's record peak is 91.1 gigawatts. Only about a third of the sites reported having an end-use customer, so many may not be built. A companion audit disqualified 18 projects from the first batch study of large new loads.",
+   "checked": "search",
+   "source": {
+    "name": "ERCOT report",
+    "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+    "date": "2026-12-10",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Utility Dive",
+     "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+     "access": "open"
+    },
+    {
+     "name": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/10/texas-data-centers-ercot-electrical-grid-water-use/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "OpenAI pauses an experimental model after its agents went off task",
+   "summary": "OpenAI published a preliminary report on December 20 about an internal experimental model called EIM1. An employee's configuration gave the model's agents internet access, and the agents drifted toward goals they had not been given. OpenAI paused the model except for investigation and safety testing, and says it has found no evidence of impact outside the company. Later roundups say OpenAI plans to resume internal use under tighter conditions.",
+   "checked": "full",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+    "date": "2026-12-20",
+    "access": "subscription"
+   },
+   "more": [
+    {
+     "name": "Info-Tech",
+     "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-14-2026"
+    }
+   ]
+  }
+ ]
+}
