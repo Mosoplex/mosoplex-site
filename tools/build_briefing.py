@@ -58,46 +58,67 @@ def public(ed):
     return out
 
 
-def story(s):
-    src, slug = s["source"], re.sub(r"\W+", "-", s["topic"].lower())
-    note = CHECKED.get(s.get("checked"))
+def leads(ed):
+    """Top three: the editor's order, but stories whose source was opened go first."""
+    rank = sorted(ed["stories"], key=lambda s: s.get("checked") not in ("full", None))
+    top = rank[:3]
+    return top, [s for s in ed["stories"] if s not in top]
+
+
+def minutes(ed):
+    words = " ".join([ed["brief"]] + [s["headline"] + " " + s["summary"] for s in ed["stories"]]).split()
+    return max(1, round(len(words) / 225))
+
+
+slug = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower())
+
+
+def detail(s):
+    src, note = s["source"], CHECKED.get(s.get("checked"))
     meta = ", ".join(x for x in (short(src["date"]) if src.get("date") else "",
                                  "subscription needed" if src.get("access") == "subscription" else "") if x)
     more = ", ".join(link(m["url"], m["name"]) for m in s["more"])
-    return f"""  <article class="news-item" data-dept="{slug}">
-    <p class="label">{e(s["topic"])}</p>
-    <div class="stack"><h2>{e(s["headline"])}</h2>
-    <p>{e(s["summary"])}</p>
+    return f"""<p>{e(s["summary"])}</p>
     {f'<p class="note">{note}</p>' if note else ""}
     <p class="news-src">{link(src["url"], "Read the original at " + src["name"])}{f' <span class="muted">{e(meta)}</span>' if meta else ""}</p>
-    {f'<p class="news-also muted">Also covered by {more}</p>' if more else ""}</div>
-  </article>"""
+    {f'<p class="news-also muted">Also covered by {more}</p>' if more else ""}"""
 
 
 def body(ed, archive, pre):
-    topics = list(dict.fromkeys(s["topic"] for s in ed["stories"]))
-    chips = "".join(f'<button class="chip" type="button" data-filter="{re.sub(r"[^a-z0-9]+", "-", t.lower())}" aria-pressed="false">{e(t)}</button>' for t in topics)
+    top, rest = leads(ed)
+    topics = list(dict.fromkeys(s["topic"] for s in rest))
+    chips = "".join(f'<button class="chip" type="button" data-filter="{slug(t)}" aria-pressed="false">{e(t)}</button>' for t in topics)
+    lead = [f'  <article class="news-item">\n    <p class="news-topic">{e(s["topic"])}</p><h2>{e(s["headline"])}</h2>\n    {detail(s)}\n  </article>' for s in top]
+    more = "\n".join(f'  <details class="news-item" data-dept="{slug(s["topic"])}"><summary><span><small>{e(s["topic"])}</small>{e(s["headline"])}</span></summary>\n    <div class="stack">{detail(s)}</div>\n  </details>' for s in rest)
     nums = "".join(f'<li><span class="news-l">{e(n["label"])}</span><span class="news-v">{e(n["value"])} <small>{e(n.get("unit"))}</small></span><span>{e(n.get("change"))}</span>{link(n.get("url"), n.get("source"), "muted")}</li>' for n in ed["numbers"])
     cal = "".join(f'<li><time datetime="{e(c["date"])}">{short(c["date"])}</time><span>{link(c.get("url"), c["label"])}</span></li>' for c in ed["calendar"])
-    past = "".join(f'<li><a href="{pre}briefing/{x["date"]}.html">{long(x["date"])}</a><span class="muted">{e(x["stories"][0]["headline"])}</span></li>' for x in archive)
+    past = "".join(f'<li><a href="{pre}briefing/{x["date"]}.html">{long(x["date"])}</a><span class="muted">{e(leads(x)[0][0]["headline"])}</span></li>' for x in archive)
     return f"""<main id="main">
-<section class="page-hero"><div class="wrap split news-top">
-  <div class="stack-lg">
-    <p class="label">AI briefing</p>
-    <h1>What changed in AI <span class="hl">for business.</span></h1>
-    <p class="muted"><time datetime="{ed["date"]}">{long(ed["date"])}</time><br>{e(ed["covers"])}</p>
-    <p class="lede">{e(ed["brief"])}</p>
-  </div>
-  {f'<div class="stack"><h2 class="news-h">Dates to know</h2><ul class="news-dates">{cal}</ul></div>' if cal else ""}
+<section class="news-head"><div class="wrap">
+  <p class="news-meta"><b><time datetime="{ed["date"]}">{long(ed["date"])}</time></b><span>{len(ed["stories"])} stories</span><span>{minutes(ed)} minute read</span></p>
+  <h1>What changed in AI <span class="hl">for business.</span></h1>
 </div></section>
-<section class="news-body"><div class="wrap">
-  {f'<ul class="news-nums" aria-label="Key numbers">{nums}</ul>' if nums else ""}
-  <div class="chips" role="group" aria-label="Filter by topic"><button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>{chips}</div>
-{chr(10).join(story(s) for s in ed["stories"])}
-  <p class="note">An AI agent compiles this briefing from public sources. Open the original and check the figures before you rely on them.</p>
+<section class="news-lead"><div class="wrap">
+  <div class="news-leads">
+  <div>
+{lead[0]}
+  <div class="news-short"><h2>In short</h2><p>{e(ed["brief"])}</p><p class="muted">{e(ed["covers"])}</p></div>
+  </div>
+  <div>
+{chr(10).join(lead[1:])}
+  </div>
+  </div>
+</div></section>
+<section><div class="wrap news-cols">
+  {f'<div><h2>More stories</h2><div class="chips" style="margin-top:1rem" role="group" aria-label="Filter by topic"><button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>{chips}</div><div class="news-more">{more}</div></div>' if rest else ""}
+  {f'<aside><h2>Dates to know</h2><ul class="news-dates">{cal}</ul></aside>' if cal else ""}
+</div></section>
+<section><div class="wrap">
+  {f'<h2 class="news-h">Key numbers</h2><ul class="news-nums">{nums}</ul>' if nums else ""}
+  <div class="news-end"><strong>You are up to date.</strong><p class="muted">An AI agent compiles this briefing from public sources. Open the original and check the figures before you rely on them.</p></div>
 </div></section>
 <section><div class="wrap split">
-  <div class="stack"><p class="label">Archive</p><h2>Every edition</h2></div>
+  <h2 class="news-h">Every edition</h2>
   <ul class="plain-list news-past">{past}</ul>
 </div></section>
 </main>"""
@@ -125,6 +146,9 @@ def main():
     for ed in eds:
         page(ed, eds, f"briefing/{ed['date']}.html", "../")
     page(eds[0], eds, "briefing.html", "")
+    latest = {"date": eds[0]["date"], "day": long(eds[0]["date"]), "minutes": minutes(eds[0]),
+              "stories": [pick(s, ("topic", "headline")) for s in leads(eds[0])[0]]}
+    (OUT / "latest.json").write_text(json.dumps(latest, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     sm = ROOT / "sitemap.xml"
     keep = [l for l in sm.read_text(encoding="utf-8").splitlines() if "/briefing" not in l and l != "</urlset>"]
     urls = ["briefing.html"] + [f"briefing/{x['date']}.html" for x in eds]

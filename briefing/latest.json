@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-26",
+ "day": "Saturday, December 26, 2026",
+ "minutes": 4,
+ "stories": [
+  {
+   "topic": "Models",
+   "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at the same prices as before"
+  },
+  {
+   "topic": "Adoption",
+   "headline": "OpenAI's customer data shows heavy users pulling away from everyone else"
+  },
+  {
+   "topic": "Agents at work",
+   "headline": "Google bundles its Gemini agent into Workspace plans and opens it to Claude"
+  }
+ ]
+}

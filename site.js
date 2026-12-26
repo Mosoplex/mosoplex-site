@@ -95,6 +95,25 @@ function initQuiz(root) {
   });
 }
 
+// ---------- Today's headlines on the home page ----------
+// briefing/latest.json is written by tools/build_briefing.py with each edition.
+async function initToday(root) {
+  const list = root.querySelector("#today-list");
+  if (!list) return;
+  try {
+    const r = await fetch("briefing/latest.json", { cache: "no-cache" });
+    if (!r.ok) return;
+    const ed = await r.json();
+    list.replaceChildren(...ed.stories.map((s) => {
+      const a = document.createElement("a"), t = document.createElement("span");
+      a.href = "briefing.html"; t.className = "news-topic"; t.textContent = s.topic;
+      a.append(t, s.headline);
+      return a;
+    }));
+    root.querySelector("#today-date").textContent = `${ed.day} · ${ed.minutes} minute read`;
+  } catch (e) { /* the link to the briefing stays in place */ }
+}
+
 // ---------- Navigation ----------
 function markNav() {
   const here = (document.body.dataset.page || "index") + ".html";
@@ -109,7 +128,7 @@ function labelTables(root) {
     t.querySelectorAll("tbody tr").forEach((tr) => [...tr.children].forEach((td, i) => { if (heads[i]) td.dataset.label = heads[i]; }));
   });
 }
-function initPage(root) { labelTables(root);  fillContact(root); initContactForm(root); initFilter(root); initQuiz(root); markNav(); }
+function initPage(root) { labelTables(root);  fillContact(root); initContactForm(root); initFilter(root); initQuiz(root); initToday(root); markNav(); }
 
 document.addEventListener("DOMContentLoaded", () => {
   const btn = document.querySelector(".menu-btn"), nav = document.querySelector(".nav");
