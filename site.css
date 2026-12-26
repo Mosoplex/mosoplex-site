@@ -151,6 +151,12 @@ section + section:not(.band) { border-top: 1px solid var(--line); }
 .ticket-foot { padding: 1rem 1.3rem; }
 @media (max-width: 480px) { .ticket-row { grid-template-columns: 2.4rem minmax(0, 1fr); } .ticket-row .tag { grid-column: 2; justify-self: start; } }
 
+.ticket-row .day { white-space: nowrap; }
+.ticket-row { grid-template-columns: 3.4rem minmax(0, 1fr) auto; }
+.ticket-row.wide { grid-template-columns: 4.6rem minmax(0, 1fr) auto; }
+.ticket-row.wide .day { text-transform: uppercase; }
+@media (max-width: 480px) { .ticket-row, .ticket-row.wide { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; } .ticket-row .tag { grid-column: 1; } }
+
 /* Flow (workflow example) */
 .flow { display: grid; gap: 0.7rem; }
 .flow-step { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: 0.8rem; align-items: baseline; }
