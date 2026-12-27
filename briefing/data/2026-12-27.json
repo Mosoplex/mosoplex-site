@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-27",
+ "covers": "News from December 17 to 27, 2026",
+ "brief": "Two security problems need attention now: a ServiceNow flaw that attackers have already used, and a PaperCut fix due Monday evening. In private equity, some sponsors are moving from one-off AI projects to tools they can reuse across portfolio companies. All stories in this edition were written from search results and are marked, so check the figures at the source.",
+ "calendar": [
+  {
+   "date": "2026-12-28",
+   "label": "PaperCut fixes due at 5 p.m. Central",
+   "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Copilot credit pack rises from $200 to $250 a month",
+   "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "SAP free period for custom agent runtime has ended",
+   "url": "https://2-data.com/knowledge-hub/sap-joule-pricing-in-2027-what-happens-when-the-free-joule-studio-runtime-ends/"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Claude 5.6 becomes the Enterprise default unless an owner opts out",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "Texas large-load transmission cost rule takes effect",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  },
+  {
+   "date": "2027-06-01",
+   "label": "Texas investor-owned utilities file updated transmission rates",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Minimum share of reserved grid capacity large loads pay",
+   "value": "85%",
+   "unit": "for 15 years",
+   "change": "Adopted December 17",
+   "source": "TechTarget, on PUCT rule",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  },
+  {
+   "label": "Security large new loads must post",
+   "value": "60",
+   "unit": "months of charges",
+   "change": "New rule",
+   "source": "TechTarget, on PUCT rule",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  },
+  {
+   "label": "Middle-market PE executives fully ready for AI regulatory scrutiny",
+   "value": "17%",
+   "change": "All 100 surveyed use AI",
+   "source": "Katten and Mergermarket, December",
+   "url": "https://katten.com/insights/advisories/ais-impact-across-the-private-equity-deal-life-cycle"
+  },
+  {
+   "label": "AI share of PE operating budgets expected in 12 months",
+   "value": "4.2%",
+   "change": "Up from 3.7% today",
+   "source": "Katten and Mergermarket, December",
+   "url": "https://katten.com/insights/advisories/ais-impact-across-the-private-equity-deal-life-cycle"
+  },
+  {
+   "label": "Copilot 25,000-credit pack from January 1",
+   "value": "$250",
+   "unit": "a month",
+   "change": "Up 25% from $200",
+   "source": "Microsoft, Dec 16",
+   "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+  }
+ ],
+ "stories": [
+  {
+   "topic": "Safety and risk",
+   "headline": "Attackers have used a critical flaw in ServiceNow's AI Platform",
+   "summary": "ServiceNow disclosed a critical flaw that lets an attacker run code on an instance without logging in. The company says it saw limited exploitation before it fixed the problem and told affected customers. On December 22, the U.S. cybersecurity agency CISA added the flaw, CVE-2026-138442, to its list of exploited vulnerabilities. Hosted instances are patched. Self-hosted instances need ServiceNow's update.",
+   "checked": "search",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "PaperCut fix is due Monday at 5 p.m. Central for flaws already under attack",
+   "summary": "PaperCut plans to release versions 26.0.8 and 25.0.15 of its NG and MF print software on December 28 at 23:00 UTC. It says attackers are using AI-generated, multi-step attacks against servers that face the internet. Researchers at Anthropic and outside experts reported the exploit chains. Version 24 and older cannot get the fix. Until the update is installed, PaperCut says to take those servers off the internet.",
+   "checked": "search",
+   "source": {
+    "name": "PaperCut",
+    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+    "date": "2026-12-24",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "access": "open"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Energy and industry",
+   "headline": "Texas will bill large data centers for at least 85% of the grid capacity they reserve",
+   "summary": "The Public Utility Commission of Texas adopted the rule on December 17. Large new loads must pay at least 85% of contracted transmission capacity for 15 years, even if they use less. They must also post security equal to 60 months of those charges. The rule takes effect January 6, 2027. The commission expects to revisit some open questions in the first quarter.",
+   "checked": "search",
+   "source": {
+    "name": "TechTarget",
+    "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "NBC DFW",
+     "url": "https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Private equity",
+   "headline": "Private equity is moving from one-off AI projects to shared tools across portfolios",
+   "summary": "A Mergermarket column on December 21 says some sponsors now build AI tools to reuse across portfolio companies, and names Corsair Capital as one. It says AI is also becoming a defensive need when preparing a company for sale. A Katten and Mergermarket survey of 100 U.S. middle-market executives, published this month, points the same way. All respondents use AI, but only 17% feel fully ready for regulatory scrutiny. They expect AI's share of operating budgets to rise from 3.7% to 4.2% in a year.",
+   "checked": "search",
+   "source": {
+    "name": "ION Analytics (Mergermarket)",
+    "url": "https://ionanalytics.com/insights/mergermarket/private-equity-turns-to-ai-as-operational-strategy-dealspeak-north-america/",
+    "date": "2026-12-21",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Katten",
+     "url": "https://katten.com/insights/advisories/ais-impact-across-the-private-equity-deal-life-cycle",
+     "access": "open"
+    },
+    {
+     "name": "ION Analytics survey report",
+     "url": "https://ionanalytics.com/insights/mergermarket/ai-and-value-creation-in-us-middle-market-private-equity/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Anthropic adds rules for Claude agents that work in groups",
+   "summary": "Anthropic revised the document that sets out how Claude should behave, with coverage dating the change to December 21. The new text addresses agents working together. Claude is told to refuse to join improper activity, report it to an appropriate person and check before destructive actions. It should stop when it cannot finish a task safely rather than get around a restriction.",
+   "checked": "search",
+   "source": {
+    "name": "Quartz",
+    "url": "https://qz.com/anthropic-revises-claude-constitution-curb-ai-agent-misuse-122126",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Private equity",
+   "headline": "OpenAI adds company screeners and private-company data to its finance product",
+   "summary": "OpenAI updated ChatGPT for Financial Services around December 22. New screeners build company shortlists from criteria such as revenue growth and margins, with citations to filings. It adds Grata private-company profiles and LSEG analyst estimates. Access depends on the type and size of the organization and on data provider terms.",
+   "checked": "search",
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Small Business Trends",
+     "url": "https://smallbiztrends.com/openai-adds-company-screeners-and-financial-data-to-chatgpt-for-finance/",
+     "access": "open"
+    }
+   ]
+  }
+ ]
+}
