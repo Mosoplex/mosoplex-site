@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-28",
+ "covers": "News from December 1 to 27, 2026",
+ "brief": "Attackers reportedly used company software to send bank transfer orders at more than 50 Chinese payment firms. Separately, an outside test of Anthropic's agent monitoring found that only 2% of simulated attacks reached human reviewers. Both stories show why it matters that a person sees and approves high-stakes actions. All of today's stories were written from search results and are marked.",
+ "calendar": [
+  {
+   "date": "2026-12-28",
+   "label": "PaperCut fixes due at 5 p.m. Central",
+   "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "SAP free runtime period for custom agents ends",
+   "url": "https://sapinsider.org/articles/sap-free-joule-studio-runtime-ends-december-ai-units/"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Copilot credit pack rises from $200 to $250 a month",
+   "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Claude 5.6 becomes the Enterprise default unless an owner opts out",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "Texas large-load transmission cost rule takes effect",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Texas Legislature convenes, with AI bill SB 594 filed",
+   "url": "https://www.chron.com/politics/article/angela-paxton-ai-bill-texas-22591366.php"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Simulated agent attacks that reached Anthropic's human reviewers",
+   "value": "2%",
+   "unit": "of 861",
+   "change": "15% stopped by one blocking filter",
+   "source": "METR, Dec 22",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+   "label": "Chinese payment firms with breached settlement accounts",
+   "value": "50+",
+   "unit": "firms",
+   "change": "Night of December 24",
+   "source": "Reuters, citing Caixin",
+   "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+  },
+  {
+   "label": "AI services in SAP's Advanced Success Plan",
+   "value": "17",
+   "unit": "services",
+   "change": "Five added",
+   "source": "SAP, Dec 17",
+   "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+  },
+  {
+   "label": "Large loads ERCOT qualified for Batch Zero",
+   "value": "234",
+   "unit": "loads",
+   "change": "18 disqualified",
+   "source": "ERCOT, Dec 10",
+   "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf"
+  }
+ ],
+ "stories": [
+  {
+   "topic": "Safety and risk",
+   "headline": "Hackers used company software to order bank transfers at Chinese payment firms",
+   "summary": "Chinese outlet Caixin reported that attackers hit settlement accounts tied to more than 50 payment firms on the night of December 24. Reuters, citing Caixin, said they exploited weaknesses in internal management systems, changed code and sent transfer orders to banks. The links they abused let company software move money without a manual login. Caixin did not say which AI tools were used or what part AI played. Banks then asked corporate clients to add an approval step for online transfers.",
+   "checked": "search",
+   "source": {
+    "name": "Reuters via Investing.com, citing Caixin",
+    "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/business/5357278-ai-powered-hack-reportedly-hits-over-50-chinese-payment-firms",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Outside testers found Anthropic's agent monitoring often missed planted attacks",
+   "summary": "METR, an independent AI safety lab, published its assessment on December 22. It fed 861 simulated attacks into Anthropic's live monitoring pipeline. One blocking filter stopped 15%, only 2% reached human reviewers, and reviewers flagged none of those in the main results. METR found no sign that agents had actually tried to do this. It said the tests did not run on real infrastructure and that Anthropic disputed some conclusions.",
+   "checked": "search",
+   "source": {
+    "name": "METR",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "date": "2026-12-22",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "SAP",
+   "headline": "SAP adds paid-plan services to help customers switch on agents and forecast AI Units",
+   "summary": "On December 17, SAP said it added five AI services to its Advanced Success Plan, for 17 in total. They cover moving to SAP-managed Joule, turning on and extending agents, and forecasting AI Unit use. Eligible RISE customers can also get help activating agents on the older SAP ECC system from December. Forecasting help does not cap spending or fix how many units a task uses.",
+   "checked": "search",
+   "source": {
+    "name": "SAP News Center",
+    "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
+    "date": "2026-12-17",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "SAPinsider",
+     "url": "https://sapinsider.org/articles/sap-advanced-success-plan-ai-services/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Energy and industry",
+   "headline": "ERCOT is again processing power-on requests from some large loads",
+   "summary": "In a notice dated December 18, ERCOT said it will resume approvals to energize some large loads. A project must meet set planning rules, count as base load and have passed the Batch Zero eligibility check. Processing had been paused after an August 3 letter from the governor. ERCOT's December 10 report had qualified 234 large loads and disqualified 18. Qualified projects still go through the Batch Zero study.",
+   "checked": "search",
+   "source": {
+    "name": "ERCOT market notice",
+    "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+    "date": "2026-12-18",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Grid and Silicon",
+     "url": "https://gridandsilicon.com/news/ercot-resumes-eligible-large-load-energization/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Policy and law",
+   "headline": "A Texas bill would keep legal blame for AI harm on people and companies",
+   "summary": "State Senator Angela Paxton filed SB 594 on December 18. It would treat AI systems as products under Texas product liability law and deny them legal personhood. A defendant could not escape liability only because a system acted on its own. The bill would not create a new ground to sue. It is only filed, and the Legislature convenes January 12.",
+   "checked": "search",
+   "source": {
+    "name": "Houston Chronicle (Chron)",
+    "url": "https://www.chron.com/politics/article/angela-paxton-ai-bill-texas-22591366.php",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "PPC Land",
+     "url": "https://ppc.land/texas-bill-says-ai-cant-marry-own-property-or-take-the-blame/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Consulting market",
+   "headline": "A private equity advisory firm bought an AI team that embeds in portfolio companies",
+   "summary": "On December 1, Crosslake Technologies announced it had acquired TechTorch. TechTorch sends forward deployed engineers into portfolio companies to rebuild revenue operations such as pricing, sales and quote-to-cash. Crosslake is backed by Falfurrias Management Partners and a Leonard Green & Partners fund. Terms were not disclosed.",
+   "checked": "search",
+   "source": {
+    "name": "Crosslake",
+    "url": "https://crosslaketech.com/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity/",
+    "date": "2026-12-01",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Pulse 2.0",
+     "url": "https://pulse2.com/crosslake-acquires-techtorch-to-expand-ai-revenue-operations-services-for-private-equity/",
+     "access": "open"
+    }
+   ]
+  }
+ ]
+}
