@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-29",
+ "covers": "News from December 16 to 29, 2026",
+ "brief": "PaperCut has released a fix for its print software, and it advises checking every server for a break-in as well as upgrading. Claude Opus 5.6 needs 30-day data retention for business use by default, so companies that rely on zero retention should check their settings before it becomes the Enterprise default on January 5. All of today's stories were written from search results and are marked, so check the figures at the source.",
+ "calendar": [
+  {
+   "date": "2026-12-31",
+   "label": "SAP free runtime period for custom agents ends",
+   "url": "https://sapinsider.org/articles/sap-free-joule-studio-runtime-ends-december-ai-units/"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Copilot credit pack rises from $200 to $250 a month",
+   "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Claude 5.6 becomes the Enterprise default unless an owner opts out",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "Texas large-load transmission cost rule takes effect",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Claude Opus 4.1 retires on Amazon Bedrock",
+   "url": "https://code.claude.com/docs/en/changelog"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Texas Legislature convenes, with AI bill SB 594 filed",
+   "url": "https://www.chron.com/politics/article/angela-paxton-ai-bill-texas-22591366.php"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Finance leaders whose organizations consistently measure AI performance",
+   "value": "29%",
+   "unit": "of 227 surveyed",
+   "source": "Grant Thornton, Dec 21",
+   "url": "https://www.grantthornton.com/insights/press-releases/2026/december/cfo-profit-expectations-reach-new-high-as-ai-investment-accelerates"
+  },
+  {
+   "label": "Finance leaders expecting AI spending to rise in 2027",
+   "value": "84%",
+   "unit": "of 227 surveyed",
+   "source": "Grant Thornton, Dec 21",
+   "url": "https://www.grantthornton.com/insights/press-releases/2026/december/cfo-profit-expectations-reach-new-high-as-ai-investment-accelerates"
+  },
+  {
+   "label": "Default data retention for Claude Opus 5.6 business use",
+   "value": "30",
+   "unit": "days",
+   "change": "Opus 5.5 has no such requirement",
+   "source": "Claude Help Center",
+   "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+  },
+  {
+   "label": "Security flaws identified so far in December",
+   "value": "~19,000",
+   "unit": "flaws",
+   "change": "Up from about 5,400 a year earlier",
+   "source": "TechCrunch citing Epoch AI, Dec 28",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+  },
+  {
+   "label": "New date for ERCOT Batch Zero results",
+   "value": "Oct 8",
+   "unit": "2027",
+   "change": "Was April 9, 2027",
+   "source": "Data Center Dynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/"
+  }
+ ],
+ "stories": [
+  {
+   "topic": "Safety and risk",
+   "headline": "PaperCut's fix is out, and every server should also be checked for break-ins",
+   "summary": "PaperCut has released versions 26.0.8 and 25.0.15 of its NG and MF print software. The two most serious flaws are rated critical, and chained flaws can let an attacker run code on the server. PaperCut reports targeted attacks on servers that face the internet. It advises checking every installation for compromise, including upgraded ones. Version 24 and older get no fix and need to move to 26.0.8.",
+   "checked": "search",
+   "source": {
+    "name": "PaperCut security bulletin",
+    "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+    "date": "2026-12-29",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Claude Opus 5.6 requires 30-day data retention unless a customer qualifies for none",
+   "summary": "Anthropic's newest Opus model needs 30-day retention for business and API use by default. Anthropic says eligible enterprises can keep zero data retention. Its help center says the rule affects organizations that had set up zero retention in the Console, in Claude Code on Enterprise, or through AWS, Google Cloud or Microsoft. Opus 5.5 has no such requirement. Consumer plans do not change.",
+   "checked": "search",
+   "source": {
+    "name": "Claude Help Center",
+    "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Claude changelog",
+     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+     "access": "open"
+    },
+    {
+     "name": "Claude Platform docs",
+     "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6",
+     "access": "open"
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Mistral tells Vibe users to change passwords and keys after a break-in",
+   "summary": "Mistral says an unknown party accessed a limited number of Vibe coding sandboxes created on November 3 and 4. It began emailing affected customers on December 24. Exposed material may include source code, uploaded files and session history. Customers should revoke or rotate any secrets stored there. Mistral says it contained the intrusion within hours.",
+   "checked": "search",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "The Factum",
+     "url": "https://thefactum.ai/articles/37adcf35-7b80-4fee-b1ec-1a197821320f",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Policy and law",
+   "headline": "White House tells agencies to use existing law against AI harms",
+   "summary": "A White House task force sent federal agencies a memo, dated about December 22. It sorts AI risks into four areas, including fraud and cyberattacks. It says the FTC can act on false or unsupported claims about what an AI system does or how safe it is. The memo creates no new legal duties. It leaves room for new rules later.",
+   "checked": "search",
+   "source": {
+    "name": "White House memo",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Nextgov/FCW",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/",
+     "access": "open"
+    },
+    {
+     "name": "DLA Piper",
+     "url": "https://www.dlapiper.com/en/insights/publications/2026/12/white-house-super-intelligence-force-memo-ai-risks",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Adoption",
+   "headline": "CFOs plan to spend more on AI, but few measure the results consistently",
+   "summary": "Grant Thornton released its quarterly survey of 227 U.S. finance leaders on December 21. It found 84% expect total AI spending to rise in 2027, and 48% expect a significant rise. Only 29% said their organizations consistently measure AI performance against business cases, targets or return goals. These are self-reported answers.",
+   "checked": "search",
+   "source": {
+    "name": "Grant Thornton",
+    "url": "https://www.grantthornton.com/insights/press-releases/2026/december/cfo-profit-expectations-reach-new-high-as-ai-investment-accelerates",
+    "date": "2026-12-21",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "CFO Dive",
+     "url": "https://www.cfodive.com/news/cfos-expect-ai-boost-2027-profits-grant-thornton-tech-roi/886088/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Reported software flaws have surged this month, adding to patching work",
+   "summary": "TechCrunch reported on December 28 that nearly 19,000 security flaws have been identified so far in December. The count for the same period last year was about 5,400. The figures come from Epoch AI, a research group. Teams must still rank and fix the flaws, and attackers also use AI. The timing suggests AI bug hunting plays a part, but the count alone does not prove it.",
+   "checked": "search",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "date": "2026-12-28",
+    "access": "open"
+   },
+   "more": []
+  },
+  {
+   "topic": "Energy and industry",
+   "headline": "ERCOT moves large power-load study results to October 2027",
+   "summary": "Data Center Dynamics reported in mid-December that ERCOT now plans to publish its Batch Zero study results on October 8, 2027. The earlier date was April 9, 2027. The studies cover large power users, mostly data centers. This is separate from the December 18 notice that lets some eligible projects seek power now.",
+   "checked": "search",
+   "source": {
+    "name": "Data Center Dynamics",
+    "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Data Phoenix",
+     "url": "https://dataphoenix.info/news/ercot-batch-zero-grid-study-delay-october-2027",
+     "access": "open"
+    }
+   ]
+  }
+ ]
+}
