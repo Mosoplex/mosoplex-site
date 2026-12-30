@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-30",
+ "covers": "News from December 28 to 30, 2026",
+ "brief": "Reuters says the latest attacks on Chinese payment firms went through business software, so payment controls deserve a check. Automated decision rules in California and Colorado reach their start date on Friday, January 1. Google's introductory price for Gemini 3.7 Flash also ends this week, which doubles its API rates. All of today's stories were written from search results and are marked, so check the figures at the source.",
+ "calendar": [
+  {
+   "date": "2026-12-31",
+   "label": "SAP free runtime period for custom agents ends",
+   "url": "https://sapinsider.org/articles/sap-free-joule-studio-runtime-ends-december-ai-units/"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "California and Colorado automated decision rules reach their start date",
+   "url": "https://cppa.ca.gov/faq.html"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Copilot credit pack rises from $200 to $250 a month",
+   "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Claude 5.6 becomes the Enterprise default unless an owner opts out",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "Texas large-load transmission cost rule takes effect",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Texas Legislature convenes, with AI bill SB 594 filed",
+   "url": "https://www.chron.com/politics/article/angela-paxton-ai-bill-texas-22591366.php"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Gemini 3.7 Flash from January 1, input and output",
+   "value": "$1.50 / $7.50",
+   "unit": "per million tokens",
+   "change": "Double the $0.75 / $3.75 introductory price",
+   "source": "Google",
+   "url": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  {
+   "label": "Top Colorado civil penalty under the new decision law",
+   "value": "$20,000",
+   "unit": "per violation",
+   "source": "Colorado General Assembly",
+   "url": "https://leg.colorado.gov/bills/sb26-189"
+  },
+  {
+   "label": "Claude personal plan accounts in the device test",
+   "value": "Under 10%",
+   "unit": "of accounts",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+  },
+  {
+   "label": "OpenAI cash used in its latest quarter, as reported",
+   "value": "$13.5B",
+   "unit": "in one quarter",
+   "source": "Financial Times via Yahoo Finance, Dec 28",
+   "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html"
+  },
+  {
+   "label": "Baldwin take-private, announced in September",
+   "value": "$7.7B",
+   "unit": "deal value",
+   "source": "Dealroom, Dec 29",
+   "url": "https://app.dealroom.co/news/note/ai-holdcos-take-on-pe-with-7-7b-baldwin-buyout"
+  }
+ ],
+ "stories": [
+  {
+   "topic": "Safety and risk",
+   "headline": "Attacks on Chinese payment firms went through ERP and office software, Reuters reports",
+   "summary": "Reuters reported on December 30 that China's largest banks are bringing back manual checks on corporate payments. The latest attacks, on December 24, targeted businesses' ERP and office automation systems, not the banks' core networks. The four biggest state banks and several others urged clients to check payment systems and disconnect third-party interfaces. Reuters relies on unnamed sources, and the sums lost were not disclosed.",
+   "checked": "search",
+   "source": {
+    "name": "Reuters via KFGO",
+    "url": "https://kfgo.com/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say/",
+    "date": "2026-12-30",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Reuters via Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Policy and law",
+   "headline": "California and Colorado rules on automated decisions reach their 2027 start date Friday",
+   "summary": "California requires businesses that use automated tools for significant decisions, including hiring, to comply from January 1, 2027. Duties include a notice before use, access rights and, with exceptions, an opt-out. Colorado's replacement law, SB 26-189, also starts January 1 and requires notices and records for covered decisions. A Colorado report says the attorney general will not enforce it for the first three months and that the final rules take effect January 14. These rules were adopted earlier and are not new this week.",
+   "checked": "search",
+   "source": {
+    "name": "California Privacy Protection Agency",
+    "url": "https://cppa.ca.gov/faq.html",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Colorado General Assembly",
+     "url": "https://leg.colorado.gov/bills/sb26-189",
+     "access": "open"
+    },
+    {
+     "name": "National Law Review",
+     "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology",
+     "access": "open"
+    },
+    {
+     "name": "National Law Review",
+     "url": "https://natlawreview.com/article/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Anthropic removes a hidden device check from Claude apps and apologizes",
+   "summary": "Anthropic says a test in Claude Desktop, run from December 15 to 27, collected machine identifiers and hardware serial numbers. It was meant to catch account farms and resellers, and covered under 10% of Free, Pro, Max and Ultra accounts. Anthropic says Team and Enterprise accounts were left out, and that it did not collect chats or documents. It has turned the check off and says it is deleting the data unless law requires keeping it.",
+   "checked": "search",
+   "source": {
+    "name": "Engadget",
+    "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "CryptoSlate",
+     "url": "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Google says an attacker used an employee credential to copy Gemini model code",
+   "summary": "Google says an attacker got into a standalone cloud testing environment on December 24 and 25. The attacker copied code for versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google reports no sign of access to customer, user or training data, or of model tampering. It has blocked the access and is working with law enforcement. Google has not explained how the credential was misused.",
+   "checked": "search",
+   "source": {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "date": "2026-12-29",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Pricing and licenses",
+   "headline": "Gemini 3.7 Flash API prices double on January 1",
+   "summary": "Google's introductory price for Gemini 3.7 Flash ends December 31. Input rises from $0.75 to $1.50 per million tokens. Output rises from $3.75 to $7.50 per million tokens. The dates were published before, so this is a scheduled change and not a new decision.",
+   "checked": "search",
+   "source": {
+    "name": "Google Gemini API pricing",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
+     "access": "open"
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com/technology/googles-gemini-3-7-flash-targets-coding-and-agents-with-a-50-introductory-price-cut",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Former researchers swear OpenAI and Anthropic loosened safety standards",
+   "summary": "Reuters reported on December 28 on sworn statements from seven current and former researchers. They say safety reviews were waived or weakened to speed launches. The statements support a suit by four states that seeks to pause some releases. Both companies dispute the claims, and Reuters said it could not verify them. No ruling was reported.",
+   "checked": "search",
+   "source": {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
+    "date": "2026-12-28",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Private equity",
+   "headline": "AI holding companies are beating private equity firms to some buyouts",
+   "summary": "The Wall Street Journal reported on December 29 that AI holding companies are competing with established buyout firms, according to a Dealroom summary. Sequence Holdings, with Michael Dell's family office, agreed in September to take Baldwin Insurance Group private for about $7.7 billion. These buyers pitch long holding periods and their own engineering teams. Their promised productivity gains are not yet proven at scale.",
+   "checked": "search",
+   "source": {
+    "name": "Dealroom",
+    "url": "https://app.dealroom.co/news/note/ai-holdcos-take-on-pe-with-7-7b-baldwin-buyout",
+    "date": "2026-12-29",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "TMCnet",
+     "url": "https://insight.tmcnet.com/insight/ai-holding-companies-challenge-private-equity-in-buyouts-c0b98f",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Models",
+   "headline": "OpenAI reportedly missed quarterly revenue targets and burned $13.5 billion",
+   "summary": "The Financial Times reported on December 28 that OpenAI's revenue growth has slowed. It says fourth-quarter results fell short of internal targets and that the latest quarter used $13.5 billion in cash. OpenAI is private and has not confirmed the figures. The report says leaders now stress revenue and efficiency over user growth.",
+   "checked": "search",
+   "source": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html",
+    "date": "2026-12-28",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Investing.com",
+     "url": "https://za.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-4643885",
+     "access": "open"
+    }
+   ]
+  }
+ ]
+}
