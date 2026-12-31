@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-31",
+ "covers": "News from December 29 to 31, 2026",
+ "brief": "Attackers are going after the software around AI and business work, including HaloPSA help desk servers and LiteLLM gateways that hold AI provider keys. In California, layoff notices must name AI when it is a substantial cause of a covered layoff, starting January 1. A new survey found that agents that plan and carry out their own goals report more unintended actions than agents that only suggest. All of today's stories were written from search results and are marked, so check the figures at the source.",
+ "calendar": [
+  {
+   "date": "2027-01-01",
+   "label": "California and Colorado automated decision rules and California AI layoff notices start",
+   "url": "https://www.littler.com/news-analysis/asap/california-amends-its-warn-act-again"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Copilot credit pack rises from $200 to $250 a month",
+   "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Claude 5.6 becomes the Enterprise default unless an owner opts out",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "Texas large-load transmission cost rule takes effect",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Texas Legislature convenes, with data center tax and AI bills filed",
+   "url": "https://www.chron.com/politics/article/angela-paxton-ai-bill-texas-22591366.php"
+  },
+  {
+   "date": "2027-01-19",
+   "label": "Gov.-elect Hinojosa is sworn in",
+   "url": "https://www.usnews.com/news/best-states/texas/articles/2026-12-30/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Texas data center tax breaks expected over two years",
+   "value": "More than $6B",
+   "unit": "over two years",
+   "source": "KUT, Dec 29",
+   "url": "https://kut.org/politics/2026-12-29/texas-data-centers-tax-exemptions-austin-tax-tx-lege"
+  },
+  {
+   "label": "Budget on the key an intruder created on a LiteLLM gateway",
+   "value": "$1M",
+   "unit": "spending limit",
+   "source": "Lupovis, Dec 21",
+   "url": "https://www.techjuice.pk/litellm-attack-react2shell-ai-keys/"
+  },
+  {
+   "label": "Unintended actions where agents plan and carry out goals",
+   "value": "25%",
+   "unit": "of organizations",
+   "change": "Compared with 7% where agents only suggest",
+   "source": "Progress Software, Dec 30",
+   "url": "https://investors.progress.com/news-releases/news-release-details/ai-adoption-outpacing-governance-organizations-scale-ai"
+  },
+  {
+   "label": "Require human approval for critical agent actions",
+   "value": "54%",
+   "unit": "of organizations",
+   "source": "Progress Software, Dec 30",
+   "url": "https://investors.progress.com/news-releases/news-release-details/ai-adoption-outpacing-governance-organizations-scale-ai"
+  }
+ ],
+ "stories": [
+  {
+   "topic": "Safety and risk",
+   "headline": "HaloPSA help desk servers are under attack, and an AI agent probed them early",
+   "summary": "A flaw chain called Halo2Shell lets an outsider take over self-hosted HaloPSA servers without a login. Attacks were seen from December 28, after exploit code became public. Halo says stable version 2.250.115 and beta 2.264.9 fix it, and hosted instances were patched. The Hacker News reports that an AI-assisted operation was already probing the ticket system on December 3.",
+   "checked": "search",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "date": "2026-12-31",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Huntress",
+     "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+     "access": "open"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Attackers are stealing AI provider keys from LiteLLM gateways",
+   "summary": "LiteLLM is software that routes a company's requests to several AI providers. Its maker published five security advisories on December 18. On December 21 the security firm Lupovis reported that an intruder used a stolen master key to create a new key with a $1 million budget. The intruder got that master key by first breaking into the company's web application.",
+   "checked": "search",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "TechJuice",
+     "url": "https://www.techjuice.pk/litellm-attack-react2shell-ai-keys/",
+     "access": "open"
+    },
+    {
+     "name": "Beri.net",
+     "url": "https://www.beri.net/article/litellm-master-key-theft-react2shell-1-million-virtual-key-survives-rotation-lupovis-cve-2026-42208-salt-key-attacker-key-hunt-checklist",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "SpaceX engineers reportedly got around a Claude block with personal accounts",
+   "summary": "The New York Times reported on December 30 that SpaceX engineers used Claude to help train Grok, which Anthropic's terms forbid. After Anthropic cut access in January, some staff reportedly used personal accounts and then outside services. Anthropic later won a right to audit SpaceX's use, according to the report. Elon Musk says the amount of Claude material was tiny and gives a different account of the cutoff.",
+   "checked": "search",
+   "source": {
+    "name": "Engadget",
+    "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+    "date": "2026-12-30",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+     "access": "open"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Adoption",
+   "headline": "Survey: agents that plan their own work report more unintended actions",
+   "summary": "Progress Software published a survey on December 30 of nearly 900 software professionals who work on AI. Unintended actions were reported by 7% where agents only suggest, 18% where they act within set limits and 25% where they plan and carry out goals. Human approval for critical actions was the most common control, at 54%. The report ties that control only weakly to overall maturity.",
+   "checked": "search",
+   "source": {
+    "name": "Progress Software",
+    "url": "https://investors.progress.com/news-releases/news-release-details/ai-adoption-outpacing-governance-organizations-scale-ai",
+    "date": "2026-12-30",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428527/0/en/ai-adoption-is-outpacing-governance-as-organizations-scale-ai-engineering-according-to-new-progress-software-report.html",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Policy and law",
+   "headline": "California layoff notices must name AI when it replaces jobs, starting Friday",
+   "summary": "SB 951 was signed on September 30 and takes effect January 1, 2027. When AI or automation is a substantial cause of a covered layoff, the Cal-WARN notice must say so. It must also describe the affected jobs, the functions being automated and the type of technology. It does not ban such layoffs or change who must give notice.",
+   "checked": "search",
+   "source": {
+    "name": "Littler",
+    "url": "https://www.littler.com/news-analysis/asap/california-amends-its-warn-act-again",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Ogletree",
+     "url": "https://ogletree.com/insights-resources/blog-posts/california-amends-cal-warn-act-to-require-ai-and-automation-disclosures-in-layoff-notices/",
+     "access": "open"
+    },
+    {
+     "name": "National Law Review",
+     "url": "https://natlawreview.com/article/california-amends-calwarn-act-require-ai-and-automation-disclosures-layoff-notices",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Energy and industry",
+   "headline": "Texas data center tax break and permits head for a January fight",
+   "summary": "KUT reported on December 29 that Texas data centers are expected to receive more than $6 billion in tax breaks over two years. Senator Joan Huffman's SB 293 would repeal the sales tax exemption, though already certified projects would keep it. Gov.-elect Gina Hinojosa has said she wants tougher data center laws before more permits are issued. AP reports that her agenda faces a harder path in the Senate.",
+   "checked": "search",
+   "source": {
+    "name": "AP via U.S. News",
+    "url": "https://www.usnews.com/news/best-states/texas/articles/2026-12-30/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas",
+    "date": "2026-12-30",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "KUT",
+     "url": "https://kut.org/politics/2026-12-29/texas-data-centers-tax-exemptions-austin-tax-tx-lege",
+     "access": "open"
+    },
+    {
+     "name": "Houston Chronicle",
+     "url": "https://www.houstonchronicle.com/politics/texas/article/joan-huffman-data-center-tax-breaks-22591453.php",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Anthropic reportedly blocked break-in attempts like the Google code theft",
+   "summary": "Reuters reported on December 30, citing an unnamed source, that Anthropic detected and blocked attempts to break into its systems. The attempts resembled the attack Google disclosed on December 29. The source said Anthropic's code, data and models were not affected. Reuters could not tell whether the same attacker was behind both.",
+   "checked": "search",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "date": "2026-12-31",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64522407/anthropic-hacking-ai-cybersecurity",
+     "access": "open"
+    }
+   ]
+  }
+ ]
+}
