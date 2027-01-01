@@ -1,0 +1,192 @@
+{
+ "date": "2027-01-01",
+ "covers": "News from December 14 to 31, 2026",
+ "brief": "New Year's Day brings admin choices more than new launches. Anthropic says Claude chat titles were sent by mistake to an outside fraud vendor, and Microsoft will turn on a new model provider for Copilot on January 21 unless admins choose otherwise. In Texas, a rule that ends sales tax on hosted AI and cloud services as data processing is due to start January 11, though the new Comptroller has said she will undo it. All five stories were written from search results and are marked.",
+ "calendar": [
+  {
+   "date": "2027-01-04",
+   "label": "Microsoft starts task-based Copilot Credit billing for Dynamics 365 agents, in phases",
+   "url": "https://www.microsoft.com/en-us/licensing/news/d365agents-copilot-credits"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Claude 5.6 becomes the Enterprise default unless an owner opts out",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "Texas large-load transmission cost rule takes effect",
+   "url": "https://www.techtarget.com/news/texas-saddles-data-centers-with-15-years-of-grid-charges/886720/"
+  },
+  {
+   "date": "2027-01-11",
+   "label": "Texas rule on hosted AI and cloud sales tax is due to take effect",
+   "url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-formally-ends-unlawful-taxes-the-legislature-never-passed-1798474020196"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Texas Legislature convenes, with data center tax and AI bills filed",
+   "url": "https://www.chron.com/politics/article/angela-paxton-ai-bill-texas-22591366.php"
+  },
+  {
+   "date": "2027-01-21",
+   "label": "Microsoft Copilot turns on the Grok provider setting by default",
+   "url": "https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "NRG gas plant for an AI data center in Freestone County",
+   "value": "$3.2B",
+   "unit": "investment",
+   "change": "1.2 gigawatts, first unit late 2029",
+   "source": "NRG, Dec 30",
+   "url": "https://www.businesswire.com/news/home/20261229666816/en/NRG-Announces-Power-Purchase-Agreement-and-Development-of-1.2-GW-of-New-Natural-Gas-Generation-in-Texas"
+  },
+  {
+   "label": "New data center load under NRG's 15-year deal",
+   "value": "1 GW",
+   "unit": "about",
+   "source": "NRG, Dec 30",
+   "url": "https://www.businesswire.com/news/home/20261229666816/en/NRG-Announces-Power-Purchase-Agreement-and-Development-of-1.2-GW-of-New-Natural-Gas-Generation-in-Texas"
+  },
+  {
+   "label": "Added spending tied to Xcel Energy's 20-year data center deal",
+   "value": "$8B",
+   "unit": "about",
+   "source": "Xcel Energy filing, Dec 31",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm"
+  },
+  {
+   "label": "New generation and purchased power for the Xcel deal",
+   "value": "4,400 MW",
+   "unit": "about",
+   "source": "Xcel Energy filing, Dec 31",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm"
+  }
+ ],
+ "stories": [
+  {
+   "topic": "Safety and risk",
+   "headline": "Anthropic says Claude chat titles went to a fraud vendor, including business plans",
+   "summary": "Anthropic says it sent chat, project and artifact titles by mistake to Sift, a vendor it uses to detect fraud. It affected Claude on the web and desktop on all plans from June 2024 to December 2026, and Claude Code on those surfaces for part of 2026. Titles can quote a prompt word for word. Anthropic says the API, the major cloud platforms and Claude Code in the terminal were not affected. It apologized, is working with Sift to delete the data and says it will audit its vendors.",
+   "checked": "search",
+   "source": {
+    "name": "Claude Help Center",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Yahoo Tech",
+     "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-says-sent-chat-titles-050512995.html",
+     "access": "open"
+    },
+    {
+     "name": "Implicator",
+     "url": "https://www.implicator.ai/claude-chat-titles-sift-fraud-firm/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Models",
+   "headline": "Microsoft turns on Grok's maker as a Copilot data processor January 21 unless you opt out",
+   "summary": "Microsoft says the setting that lets SpaceXSI, maker of Grok, process data in Copilot will default to all users on January 21. This applies to eligible organizations that have not made a choice. An admin can select No users, or limit it to a named group. Using Grok also needs usage-based billing to be set up. EU Data Boundary customers stay off by default, and the US government clouds do not offer it.",
+   "checked": "search",
+   "source": {
+    "name": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Microsoft message MC1595002 (mirror)",
+     "url": "https://mc.merill.net/message/MC1595002",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Policy and law",
+   "headline": "Texas rule ends sales tax on hosted AI and cloud as data processing from January 11",
+   "summary": "The Texas Comptroller's office said on December 28 it has adopted rules that take hosted services, including cloud computing and AI platforms, out of taxable data processing. The change starts January 11 unless a law names a service as taxable. Software stays taxable. The new Comptroller, Sarah Eckhardt, takes office today and has said she will undo the rules. A City of Austin lawsuit targets a related streaming rule, not the AI change.",
+   "checked": "search",
+   "source": {
+    "name": "Texas Comptroller",
+    "url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-formally-ends-unlawful-taxes-the-legislature-never-passed-1798474020196",
+    "date": "2026-12-28",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Texas Comptroller, adoption notice",
+     "url": "https://comptroller.texas.gov/about/media-center/news/20261223-comptroller-huffines-announces-adoption-of-tax-rule-amendments-clarifying-manufacturing-exemptions-technology-services-and-streaming-services-1797977542406",
+     "access": "open"
+    },
+    {
+     "name": "Legal500",
+     "url": "https://www.legal500.com/intelligence/united-states/tax/texas-comptroller-narrows-sales-tax-treatment-of-saas-cloud-computing-and-ai-services-under-amended-regulation",
+     "access": "open"
+    },
+    {
+     "name": "KXAN",
+     "url": "https://www.kxan.com/news/texas-politics/comptroller-elect-sarah-eckhardt-comptroller-don-huffines-feud-over-rule-changes-tax-cuts-amid-transition/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Energy and industry",
+   "headline": "NRG will build a Texas gas plant to power an unnamed AI company's data center",
+   "summary": "NRG announced on December 30 a 15-year power deal with an unnamed cloud and AI company for about 1 gigawatt of new load. It plans a 1.2 gigawatt gas plant in Freestone County, at about $3.2 billion, with about 200 megawatts available to the Texas grid. The first unit is due in late 2029. A day later, Xcel Energy disclosed a 20-year data center deal tied to about $8 billion in added spending.",
+   "checked": "search",
+   "source": {
+    "name": "NRG via Business Wire",
+    "url": "https://www.businesswire.com/news/home/20261229666816/en/NRG-Announces-Power-Purchase-Agreement-and-Development-of-1.2-GW-of-New-Natural-Gas-Generation-in-Texas",
+    "date": "2026-12-30",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "ENR",
+     "url": "https://www.enr.com/articles/64631-kiewit-ge-to-build-nrgs-32b-texas-power-plant-for-undisclosed-ai-hyperscaler",
+     "access": "open"
+    },
+    {
+     "name": "Xcel Energy filing, SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm",
+     "access": "open"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/xcel-energy-20-year-data-center-power-deal-123126",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Agents at work",
+   "headline": "ChatGPT Enterprise is due to merge chat and agent work around mid-January",
+   "summary": "In December, OpenAI began combining its Chat and Work modes into one ChatGPT conversation that can move from questions to agent tasks. Enterprise workspaces got an opt-in beta that admins control by role. OpenAI's rate card plans general availability for mid-January, when eligible members with Work access switch automatically. It also plans to retire Chat Thinking on Enterprise in mid-February.",
+   "checked": "search",
+   "source": {
+    "name": "OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "OpenAI rate card for Enterprise",
+     "url": "https://help.openai.com/en/articles/20001415-chatgpt-rate-card-for-enterprise-usd-pricing",
+     "access": "open"
+    },
+    {
+     "name": "TechCrunch, Nov. 25",
+     "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+     "access": "open"
+    }
+   ]
+  }
+ ]
+}
