@@ -1,0 +1,162 @@
+{
+ "date": "2027-01-02",
+ "covers": "News from December 24, 2026 to January 2, 2027",
+ "brief": "Two Claude features will turn on by themselves this month unless an organization's owners choose otherwise. Web search starts on January 15 for Enterprise organizations that never saved a setting, and skills from connectors start on January 21 for Team and Enterprise plans. Separately, AI recorder maker Plaud says an intruder reached recordings and transcripts from some customer workspaces. All of today's stories were written from search results and are marked.",
+ "calendar": [
+  {
+   "date": "2027-01-04",
+   "label": "Microsoft starts task-based Copilot Credit billing for Dynamics 365 agents, in phases",
+   "url": "https://www.microsoft.com/en-us/licensing/news/d365agents-copilot-credits"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Claude 5.6 becomes the Enterprise default unless an owner opts out",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2027-01-11",
+   "label": "Texas rule on hosted AI and cloud sales tax is due to take effect",
+   "url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-formally-ends-unlawful-taxes-the-legislature-never-passed-1798474020196"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Texas Legislature convenes, with data center tax and AI bills filed",
+   "url": "https://www.chron.com/politics/article/angela-paxton-ai-bill-texas-22591366.php"
+  },
+  {
+   "date": "2027-01-15",
+   "label": "Claude Enterprise web search turns on where no setting was saved",
+   "url": "https://claude.com/changelog/web-search-on-by-default"
+  },
+  {
+   "date": "2027-01-21",
+   "label": "Copilot's Grok provider setting and Claude MCP skills turn on by default",
+   "url": "https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Grok 5 beta price, input",
+   "value": "$1",
+   "unit": "per million tokens",
+   "change": "List price is $2",
+   "source": "xAI docs",
+   "url": "https://docs.x.ai/docs/models"
+  },
+  {
+   "label": "Grok 5 beta price, output",
+   "value": "$3",
+   "unit": "per million tokens",
+   "change": "List price is $6",
+   "source": "xAI docs",
+   "url": "https://docs.x.ai/docs/models"
+  },
+  {
+   "label": "Top company fine in China's draft AI law",
+   "value": "10M",
+   "unit": "yuan",
+   "change": "Draft only",
+   "source": "MLQ.ai, draft of Dec 31",
+   "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+  }
+ ],
+ "stories": [
+  {
+   "topic": "Safety and risk",
+   "headline": "Claude Enterprise will switch on web search and connector skills unless owners say no",
+   "summary": "Anthropic says web search turns on January 15 for existing Enterprise organizations that never saved a setting for it. On January 21, skills supplied by MCP connectors turn on by default for Team and Enterprise plans. On Enterprise, that covers members who sign in with the login command, and it stays off for HIPAA, zero data retention and customer-managed key setups. Owners can keep each feature disabled in organization settings.",
+   "checked": "search",
+   "source": {
+    "name": "Claude changelog",
+    "url": "https://claude.com/changelog/web-search-on-by-default",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "Claude Code docs, MCP",
+     "url": "https://code.claude.com/docs/en/mcp",
+     "access": "open"
+    },
+    {
+     "name": "Claude changelog, advisor",
+     "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "AI meeting recorder maker Plaud says an intruder reached customer recordings",
+   "summary": "Plaud, which sells AI voice recorders, disclosed unauthorized access to part of its Amazon cloud storage. Recordings, transcripts and AI summaries from some personal and Team workspaces were reached. The company found the activity by December 15 and posted a notice dated December 31. It has not said how many customers were affected and reports no evidence of misuse so far.",
+   "checked": "search",
+   "source": {
+    "name": "9to5Google",
+    "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+    "date": "2027-01-01",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "CyberInsider",
+     "url": "https://cyberinsider.com/plaud-data-breach-exposes-recordings-transcripts/",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Safety and risk",
+   "headline": "Orlando Health blamed an AI hacking tool after staff fell back to paper",
+   "summary": "Orlando Health took some systems offline on December 20. On December 24 it blamed ARTEX, which it called an AI-enabled hacking tool, and on December 26 it said it believed the incident was contained. Reporting describes ARTEX as an open-source security testing framework that attackers have reused. The hospital system has not published technical proof, how the attackers got in or whether data was taken.",
+   "checked": "search",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Models",
+   "headline": "xAI released Grok 5 in a limited beta at half its list price",
+   "summary": "xAI listed a Grok 5 launch dated December 31. Its model documents say beta access is limited to selected enterprise teams. The beta price is $1 per million input tokens and $3 per million output tokens, against list prices of $2 and $6. The company aims it at coding, agent tasks and knowledge work.",
+   "checked": "search",
+   "source": {
+    "name": "xAI news",
+    "url": "https://x.ai/news",
+    "date": "2026-12-31",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "xAI model and pricing docs",
+     "url": "https://docs.x.ai/docs/models",
+     "access": "open"
+    }
+   ]
+  },
+  {
+   "topic": "Policy and law",
+   "headline": "China published a draft AI law that would reach some foreign providers",
+   "summary": "China's top legislature released an 81-article draft on December 31, with comments open until January 29. Reports say it covers foreign organizations that provide AI services to users inside China. Company fines could reach 10 million yuan, and regulators could inspect facilities and run technical checks. It is a draft with no start date.",
+   "checked": "search",
+   "source": {
+    "name": "National Law Review via NewsBreak",
+    "url": "https://www.newsbreak.com/the-national-law-review-329296004/5101568007610-china-s-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions",
+    "access": "open"
+   },
+   "more": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
+     "access": "open"
+    }
+   ]
+  }
+ ]
+}
